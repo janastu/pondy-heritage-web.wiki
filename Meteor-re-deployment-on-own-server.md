@@ -4,6 +4,7 @@ Git pull latest changes
 Step2
 meteor rebuild
 *ensure the build directory is updated
+
 Step 3
 npm install @ path /home/pondy/pondy-heritage-web/.meteor/local/build/programs/server
 
