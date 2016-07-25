@@ -3,6 +3,7 @@ Git pull latest changes
 
 Step2
 meteor rebuild
+
 *ensure the build directory is updated
 
 Step 3
