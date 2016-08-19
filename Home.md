@@ -48,19 +48,7 @@ script
     export METEOR_SETTINGS="\
 {\
 \
-    \"contactForm\": {\
-        \"emailTo\": \"bhanu@servelots.com\"\
-        },\
-    \"kadira\": {\
-        \"appId\": \"rCPwr3YYdfqiNu427\",\
-        \"appSecret\": \"d83f81f7-1d7a-49c1-8075-0f25bfc2be1b\"\
-    },\
-    \"public\": {\
-        \"analyticsSettings\": {\
-            \"Mixpanel\": {\
-                \"token\":\"d9435c9b09ba82ba272d1847f9242228\",\
-                \"people\": true\
-            }\
+    
         },\
 \
         \"apis\": {\
@@ -74,7 +62,7 @@ script
         },\
         \"appConfig\": {\
             \"appId\": \"PondyMap\",\
-            \"mapBoxToken\": \"pk.eyJ1IjoicGF1bG9ib3JnZXMiLCJhIjoicFQ1Sll5ZyJ9.alPGD574u3NOBi2iiIh--g\",\
+            \"mapBoxToken\": \"",\
             \"tileLayer\": \"mapbox.pirates\",\
             \"mapInitialView\": [11.972157926492702, 79.81773376464844]\
 \
