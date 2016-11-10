@@ -16,8 +16,10 @@ meteor should run with --settings flag using settings.json
 
 reference: [Meteor docs for Custom Deployment](https://guide.meteor.com/deployment.html#custom-deployment)
 
+###############################################################################################################
 
-Welcome to the pondy-heritage-web wiki!
+
+## Welcome to the pondy-heritage-web wiki!
 
 How to build and deploy on the web?
 
