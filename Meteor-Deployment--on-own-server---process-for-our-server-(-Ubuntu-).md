@@ -13,3 +13,5 @@ The node dependencies need to be installed at path <unzipped>/bundle/program/ser
 now the project is like any usual node application for deployment,
 nginx conf file should be created with path to <unzipped>/bundle/program/server/main.js 
 meteor should run with --settings flag using settings.json
+
+reference: [Meteor docs for Custom Deployment](https://guide.meteor.com/deployment.html#custom-deployment)
