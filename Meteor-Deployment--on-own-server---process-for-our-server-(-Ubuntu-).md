@@ -15,7 +15,7 @@ nginx conf file should be created with path to <unzipped>/bundle/program/server/
 meteor should run with --settings flag using settings.json
 
 reference: [Meteor docs for Custom Deployment](https://guide.meteor.com/deployment.html#custom-deployment)
-Beware before using the new javascript styles or other errors which can prevent minifying and bundling the build
+  Beware of using the new javascript styles or other errors which can prevent minifying and bundling the build
 debug by running meteor with --production flag
 Meteor 1.4.x bug with minifying files in production vs dev #7994
 
