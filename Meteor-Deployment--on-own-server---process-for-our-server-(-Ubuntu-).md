@@ -19,7 +19,7 @@ reference: [Meteor docs for Custom Deployment](https://guide.meteor.com/deployme
 
 Beware of using the new javascript styles or other errors which can prevent minifying and bundling the build
 debug by running meteor with --production flag
-Meteor 1.4.x bug with minifying files in production vs dev #7994
+[Meteor 1.4.x bug with minifying files in production vs dev #7994](https://github.com/meteor/meteor/issues/7994)
 
 
 ***
