@@ -2,7 +2,7 @@
 1. _pondy@ubuntu:~/pondy-heritage-back$ meteor --settings settings.json --port 8085_
 ^C
 pondy@ubuntu:~/pondy-heritage-back$ meteor --settings settings.json --port 8085 --production
-[[[[[ ~/pondy-heritage-back ]]]]]
+
 
 => Started proxy.
 => Started MongoDB.
