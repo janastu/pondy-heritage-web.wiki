@@ -6,7 +6,7 @@ In order to install Nginx we execute:
 ``` sudo apt-get install nginx ```
 If going to your server's public IP displays nginx default page
 Then,
-### success
+### status: success
 
 
 ## Step Two — Setting Up a MongoDB Database
@@ -29,7 +29,7 @@ tcp        0      0 127.0.0.1:28017         0.0.0.0:*               LISTEN
 unix  2      [ ACC ]     STREAM     LISTENING     6091441  /tmp/mongodb-27017.sock 
 ```
 
-### SUCCESS
+### Status: SUCCESS
 
 
 
@@ -47,7 +47,6 @@ Expected Output
 ```Branch V0.0.2 set up to track remote branch V0.0.2 from origin```
 SUCCESS
 
-## Step 3(c)
 '''pondy@ubuntu:~/pondy-heritage-web$git checkout V0.0.2 
 Switched to a new branch 'V0.0.2'''
 
