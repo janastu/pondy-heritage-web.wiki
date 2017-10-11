@@ -9,7 +9,7 @@ Then,
 ### status: success
 
 
-## Step Two — Setting Up a MongoDB Database
+## Step 2 — Setting Up a MongoDB Database
 
 We will install MongoDB from the regular Ubuntu repository. The standard configuration should be fine. There is no authentication required to connect to the database, but connections are only possible from localhost. This means that no external connections are possible, and thus the database is safe, as long as we don't have untrusted users with SSH access to the system.
 Install the MongoDB server package:
@@ -50,8 +50,8 @@ Expected Output
 
 Status: SUCCESS
 
-'''pondy@ubuntu:~/pondy-heritage-web$git checkout V0.0.2 
-Switched to a new branch 'V0.0.2'''
+```pondy@ubuntu:~/pondy-heritage-web$git checkout V0.0.2 
+Switched to a new branch 'V0.0.2```
 
 
 ## STEP 4 install meteor
