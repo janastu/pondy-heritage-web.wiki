@@ -19,13 +19,15 @@ Install the MongoDB server package:
 
 This is everything we need to do to get MongoDB running. To be sure that access from external hosts is not possible, we execute the following to be sure that MongoDB is bound to 127.0.0.1. 
 Check with this command:
-``` netstat -ln | grep -E '27017|28017' ```
+``` netstat -ln | grep -E '27017|28017' 
+```
 
 
 Expected output:
 ```tcp        0      0 127.0.0.1:27017         0.0.0.0:*               LISTEN
 tcp        0      0 127.0.0.1:28017         0.0.0.0:*               LISTEN
-unix  2      [ ACC ]     STREAM     LISTENING     6091441  /tmp/mongodb-27017.sock ```
+unix  2      [ ACC ]     STREAM     LISTENING     6091441  /tmp/mongodb-27017.sock 
+```
 
 ### SUCCESS
 
