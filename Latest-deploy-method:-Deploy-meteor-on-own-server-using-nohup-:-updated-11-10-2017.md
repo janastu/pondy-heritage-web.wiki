@@ -7,7 +7,7 @@ In order to install Nginx we execute:
 If going to your server's public IP displays nginx default page
 Then,
 ### success
-***********************
+
 
 ## Step Two — Setting Up a MongoDB Database
 
@@ -15,7 +15,7 @@ We will install MongoDB from the regular Ubuntu repository. The standard configu
 Install the MongoDB server package:
 
 ```apt-get install mongodb-server```
-****************************************
+
 
 This is everything we need to do to get MongoDB running. To be sure that access from external hosts is not possible, we execute the following to be sure that MongoDB is bound to 127.0.0.1. 
 Check with this command:
@@ -29,7 +29,7 @@ unix  2      [ ACC ]     STREAM     LISTENING     6091441  /tmp/mongodb-27017.so
 
 ### SUCCESS
 
-************************************
+
 
 ## STEP 3(a) Setup project
 create a deployment user without sudo access and no password
@@ -49,7 +49,7 @@ SUCCESS
 '''pondy@ubuntu:~/pondy-heritage-web$git checkout V0.0.2 
 Switched to a new branch 'V0.0.2'''
 
-*************************
+
 ## STEP 4 install meteor
 
 ```curl https://install.meteor.com | /bin/sh```
