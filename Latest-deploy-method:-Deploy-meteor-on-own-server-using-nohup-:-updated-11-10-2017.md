@@ -41,10 +41,14 @@ and cd into the app root.
 ## STEP 3(b) Git workflow
 Default branch is V0.0.2 ( stable version)
 in case if you want to deploy other branches, follow below step.
+
 ```pondy@ubuntu:~/pondy-heritage-web$ git branch local_branch_name remote_branch_path```
+
 Expected Output
+
 ```Branch V0.0.2 set up to track remote branch V0.0.2 from origin```
-SUCCESS
+
+Status: SUCCESS
 
 '''pondy@ubuntu:~/pondy-heritage-web$git checkout V0.0.2 
 Switched to a new branch 'V0.0.2'''
@@ -58,11 +62,13 @@ Switched to a new branch 'V0.0.2'''
 ## Step 5: Test application, if running fine
 
 You can also specify further config options like mongodb url (for more refer to meteor documentation)
+
 ```
  pondy@ubuntu:~/pondy-heritage-web$ meteor --settings settings.json --port 8086 --production
 ```
 ## Step 6 - The final step
 To deploy, meaning run the app using meteor-cli in the background, we use nohup
+
 ```$ nohup meteor --settings settings.json --port 8086 --production```
 
 ### we can choose to deprecate this pondy.conf option due to our new method of deploying using meteor cli to run the app in the background
