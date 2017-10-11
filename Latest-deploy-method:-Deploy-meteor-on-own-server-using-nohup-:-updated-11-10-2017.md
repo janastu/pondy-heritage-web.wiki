@@ -19,8 +19,7 @@ Install the MongoDB server package:
 
 This is everything we need to do to get MongoDB running. To be sure that access from external hosts is not possible, we execute the following to be sure that MongoDB is bound to 127.0.0.1. 
 Check with this command:
-``` netstat -ln | grep -E '27017|28017' 
-```
+``` netstat -ln | grep -E '27017|28017' ```
 
 
 Expected output:
@@ -66,7 +65,7 @@ You can also specify further config options like mongodb url (for more refer to 
 To deploy, meaning run the app using meteor-cli in the background, we use nohup
 ```$ nohup meteor --settings settings.json --port 8086 --production```
 
-we can choose to deprecate this pondy.conf option due to our new method of deploying using meteor cli to run the app in the background>
+### we can choose to deprecate this pondy.conf option due to our new method of deploying using meteor cli to run the app in the background
 
 ```Pondy.conf
 
