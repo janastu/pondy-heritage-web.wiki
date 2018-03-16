@@ -15,3 +15,8 @@ pondy@ubuntu:~/pondy-heritage-back$ meteor --settings settings.json --port 8085 
 2. pondy@ubuntu:~/pondy-heritage-back$ nohup meteor --settings settings.json --port 8085 --production &
 [1] 4598
 
+
+some times meteor crashes
+
+ sudo service nginx restart
+
